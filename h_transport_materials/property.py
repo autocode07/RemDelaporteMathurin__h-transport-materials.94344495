@@ -37,7 +37,8 @@ class Property:
         self.author = author
 
     def value(self, T):
-        pass
+        """TODO: Implement this function"""
+        raise NotImplementedError("Subclasses must implement the value method")
 
 
 class ArrheniusProperty(Property):
