@@ -75,6 +75,7 @@ class ArrheniusProperty(Property):
 
     @range.setter
     def range(self, value):
+        """TODO: Implement this function"""
         self._range = value
 
     @property
