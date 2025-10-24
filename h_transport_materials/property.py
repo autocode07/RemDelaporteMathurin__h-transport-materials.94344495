@@ -125,9 +125,9 @@ class ArrheniusProperty(Property):
         if not isinstance(value, (list, np.ndarray)):
             raise TypeError("data_y accepts list or np.ndarray")
         elif isinstance(value, list):
-            self._data_y = np.array(value)
-        else:
             self._data_y = value
+        else:
+            self._data_y = np.array(value)
 
     def fit(self):
         self.pre_exp, self.act_energy = fit_arhenius(self.data_y, self.data_T)
