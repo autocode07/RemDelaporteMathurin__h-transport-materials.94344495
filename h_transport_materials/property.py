@@ -89,8 +89,6 @@ class ArrheniusProperty(Property):
 
     @property
     def act_energy(self):
-        if self._act_energy is None and self.data_T is not None:
-            self.fit()
         return self._act_energy
 
     @act_energy.setter
